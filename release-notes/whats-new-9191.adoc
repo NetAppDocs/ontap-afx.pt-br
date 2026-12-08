@@ -147,6 +147,11 @@ A partir do ONTAP 9.19.1, o ONTAP adiciona suporte local para NFS sobre TLS com 
 | Atualizar | Descrição 
 
 
+| Suporte empresarial para AFX de 32 nós  a| 
+Você pode implantar clusters do ONTAP AFX em escala de 32 nós com suporte completo a recursos empresariais, igualando os recursos anteriormente disponíveis apenas com implantações menores do AFX. Isso permite que clientes empresariais, especificamente aqueles que executam treinamento de IA/ML e pipelines de dados, criem clusters de armazenamento maiores e mais densos sem sacrificar os serviços de dados empresariais. O AFX herda toda a gama de recursos aplicáveis do ONTAP unificado, como tiering, proteção de dados, snapshots e resiliência. O suporte a protocolos NAS e de objetos, incluindo NFS, SMB, S3, o FlexGroup e o FlexCache, foi validado nessa escala, juntamente com fluxos de trabalho de HA e recuperação, para garantir uma operação confiável à medida que suas implantações do AFX crescem.
+
+
+
 | link:../administer/monitor-cluster-performance.html["Suporte do System Manager para detalhes da capacidade da zona de disponibilidade de storage."]  a| 
 Você pode visualizar os detalhes da capacidade da sua zona de disponibilidade de storage, incluindo limites de espaço, espaço consumido por snapshots e redução de dados no System Manager. Você também pode definir limites de uso de espaço para a porcentagem na qual deseja que o ONTAP gere alertas de aviso e críticos.
 
